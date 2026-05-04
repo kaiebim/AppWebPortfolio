@@ -1,13 +1,22 @@
-html,
-body {
-    background: #f8fafc;
+:root {
+    --cor-um: #f1ebeb;
+    --cor-dois: #eee8e8;
+    --cor-tres: #cacaca;
+    --cor-quatro: #5cceee;
+    --cor-cinco: #24c0eb;
+    --cor-texto-branco: #f8fafc;
+    --cor-texto-preto: #323232;
+}
+
+html, body {
+    background: var(--cor-um);
     font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
     margin: 0;
 }
 
 .pagina-inicial {
-    background: #f8fafc;
-    color: #1e293b;
+    background: var(--cor-dois);
+    color: var(--cor-texto-preto);
     min-height: 100vh;
     padding: 2rem 1.5rem 4rem;
 }
@@ -23,9 +32,9 @@ body {
 }
 
 .banner-principal {
-    background: linear-gradient(135deg, #1d4ed8, #0f172a);
+    background: var(--cor-quatro);
     border-radius: 20px;
-    color: #f8fafc;
+    color: var(--cor-texto-branco);
     padding: 2rem;
     text-align: center;
 }
@@ -39,7 +48,7 @@ body {
 }
 
 .subtitulo-banner {
-    color: #bfdbfe;
+    color: var(--cor-texto-preto);
     margin: 0 0 0.75rem;
 }
 
@@ -62,7 +71,7 @@ body {
 }
 
 .cartao-destaque {
-    background: #ffffff;
+    background: var(--cor-cinco);
     border: 1px solid #dbe4f0;
     border-radius: 16px;
     box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
@@ -70,20 +79,20 @@ body {
 }
 
 .cartao-claro {
-    background: #ffffff;
+    background: var(--cor-um);
 }
 
 .cartao-escuro {
-    background: #1e293b;
-    color: #f8fafc;
+    background: var(--cor-cinco);
+    color: var(--cor-texto-branco);
 }
 
 .cartao-destaque-contato {
-    background: #fff7ed;
+    background: var(--cor-dois);
 }
 
 .numero-destaque {
-    color: #2563eb;
+    color: var(--cor-texto-preto);
     display: inline-block;
     margin-bottom: 1.25rem;
 }
