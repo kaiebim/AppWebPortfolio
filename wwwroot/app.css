@@ -1,9 +1,9 @@
 :root {
-    --cor-um: #f1ebeb;
-    --cor-dois: #eee8e8;
-    --cor-tres: #cacaca;
-    --cor-quatro: #5cceee;
-    --cor-cinco: #24c0eb;
+    --cor-um: rgb(197, 121, 59);
+    --cor-dois: rgb(224, 212, 203);
+    --cor-tres: rgb(204, 138, 100);
+    --cor-quatro: rgb(77, 39, 7);
+    --cor-cinco: #cf5813;
     --cor-texto-branco: #f8fafc;
     --cor-texto-preto: #323232;
 }
@@ -48,7 +48,7 @@ html, body {
 }
 
 .subtitulo-banner {
-    color: var(--cor-texto-preto);
+    color: var(--cor-texto-branco);
     margin: 0 0 0.75rem;
 }
 
@@ -88,7 +88,7 @@ html, body {
 }
 
 .cartao-destaque-contato {
-    background: var(--cor-dois);
+    background: var(--cor-tres);
 }
 
 .numero-destaque {
@@ -118,6 +118,7 @@ html, body {
     .cartao-destaque a:focus {
         text-decoration: underline;
     }
+
 
 
 @media (max-width: 900px) {
